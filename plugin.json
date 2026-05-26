@@ -1,23 +1,13 @@
 {
   "name": "ats-playground",
-  "version": "1.0.0",
   "description": "ATS Playground skills for job assessment automation with local preprocessing",
-  "author": "pluto-atom-4",
+  "version": "1.0.0",
+  "author": {
+    "name": "pluto-atom-4"
+  },
+  "license": "MIT",
   "homepage": "https://github.com/pluto-atom-4/copilot-plugin-ats-playground",
   "repository": "https://github.com/pluto-atom-4/copilot-plugin-ats-playground",
-  "license": "MIT",
-  "skills": [
-    {
-      "name": "ats-nlp-setup",
-      "description": "Configure NLP models and spaCy environment for preprocessing"
-    },
-    {
-      "name": "ats-preprocessing",
-      "description": "Preprocess job postings with MarkItDown, spaCy, and token counting"
-    },
-    {
-      "name": "ats-assessment",
-      "description": "Assess job matches using Claude with local preprocessing"
-    }
-  ]
+  "keywords": ["ats", "job-assessment", "nlp", "preprocessing"],
+  "skills": "skills/"
 }
