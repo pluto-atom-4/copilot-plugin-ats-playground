@@ -4,35 +4,20 @@
   "description": "ATS Playground skills for job assessment automation with local preprocessing",
   "author": "pluto-atom-4",
   "homepage": "https://github.com/pluto-atom-4/copilot-plugin-ats-playground",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/pluto-atom-4/copilot-plugin-ats-playground"
-  },
+  "repository": "https://github.com/pluto-atom-4/copilot-plugin-ats-playground",
   "license": "MIT",
   "skills": [
     {
       "name": "ats-nlp-setup",
-      "description": "Configure NLP models and spaCy environment for preprocessing",
-      "usage": "/ats-nlp-setup [--model MODEL] [--validate]",
-      "tags": ["nlp", "setup", "configuration"],
-      "category": "setup"
+      "description": "Configure NLP models and spaCy environment for preprocessing"
     },
     {
       "name": "ats-preprocessing",
-      "description": "Preprocess job postings with MarkItDown, spaCy, and token counting",
-      "usage": "/ats-preprocessing [--source SOURCE] [--show-estimates] [--interactive]",
-      "tags": ["preprocessing", "tokenization", "cost-estimation"],
-      "category": "processing"
+      "description": "Preprocess job postings with MarkItDown, spaCy, and token counting"
     },
     {
       "name": "ats-assessment",
-      "description": "Assess job matches using Claude with local preprocessing (80-90% cost savings)",
-      "usage": "/ats-assessment [--cv CV_FILE] [--jobs JOB_LIST] [--min-score MIN_SCORE]",
-      "tags": ["assessment", "scoring", "job-matching"],
-      "category": "analysis"
+      "description": "Assess job matches using Claude with local preprocessing"
     }
-  ],
-  "requiredVersion": ">=1.0.0",
-  "permissions": ["read:user", "repo"],
-  "keywords": ["ats", "job-assessment", "nlp", "preprocessing", "cost-optimization"]
+  ]
 }
